@@ -2,7 +2,7 @@
 
 **A neighborhood-level decision-support tool for exploring restaurant location opportunities across New York City.**
 
-[Open the interactive website](https://sophiameyers.github.io/NYC-Restaurant-Site-Selection/)
+[interactive website](https://sophiameyers.github.io/NYC-Restaurant-Site-Selection/)
 
 ## Project Overview
 
@@ -21,16 +21,12 @@ The goal is to help prospective restaurant owners investigate neighborhood chara
 
 ## Interactive Website
 
-The website includes four main sections:
-
 - **Home:** Introduces the project and its purpose.
 - **Explore:** Displays an interactive map of NYC neighborhoods. Users can filter by borough, select different indicators, and click neighborhoods to inspect their profiles.
 - **Compare:** Allows users to select two neighborhoods and compare demographic, restaurant, outdoor dining, and commercial-context indicators through tables and charts.
 - **Methodology:** Documents the data sources, analytical procedures, indicator definitions, and limitations.
 
 ## Data Sources
-
-The analysis integrates several sources of publicly available data:
 
 1. **U.S. Census Bureau – American Community Survey (ACS):** Demographic and socioeconomic indicators, including population, households, median household income, rent, and age.
 2. **NYC restaurant inspection data:** Restaurant inspection records, scores, grades, and cuisine information.
@@ -65,32 +61,8 @@ The workflow includes:
 - Plotly
 - GitHub Pages
 
-## Repository Structure
-
-```text
-NYC-Restaurant-Site-Selection/
-├── assets/
-│   ├── css/
-│   └── js/
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── geojson/
-├── docs/
-├── notebooks/
-├── _quarto.yml
-├── index.qmd
-├── explore.qmd
-├── compare.qmd
-├── methodology.qmd
-└── README.md
-```
-
-The `docs/` directory contains the rendered website published through GitHub Pages. The notebooks and data directories contain the project workflow and supporting datasets.
 
 ## Limitations
-
-The indicators provide neighborhood-level context and should not be interpreted as a definitive measure of restaurant site suitability.
 
 - Neighborhood-level demographic estimates are approximate because ACS census tract data were aggregated to NTA boundaries.
 - Restaurant inspection records do not represent customer satisfaction or overall restaurant quality. Inspection scores reflect violations, and data coverage varies across neighborhoods.
