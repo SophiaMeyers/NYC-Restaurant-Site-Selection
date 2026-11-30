@@ -1,0 +1,19 @@
+# Quarto
+/.quarto/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Quarto preview log
+quarto-preview.log
+
+# Generated notebook exports
+notebooks/*.html
+notebooks/*_files/
+
+# macOS
+.DS_Store
+
+# Quarto notebook intermediates
+**/*.quarto_ipynb

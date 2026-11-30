@@ -1,0 +1,499 @@
+/*-- scss:defaults --*/
+
+$body-bg: #f7f6f2;
+$body-color: #292929;
+$link-color: #d95d2a;
+$primary: #d95d2a;
+$font-family-sans-serif: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+
+:root {
+  --ink: #292929;
+  --muted: #6b6b66;
+  --paper: #f7f6f2;
+  --orange: #d95d2a;
+  --line: #deddd6;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 16px;
+}
+
+.navbar {
+  border-bottom: 1px solid #3b3b3b;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.navbar .nav-link {
+  font-size: 0.92rem;
+}
+
+.hero {
+  padding: 90px 0 75px;
+  max-width: 1100px;
+}
+
+.eyebrow {
+  color: var(--orange);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.76rem;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(2.8rem, 6vw, 5.2rem);
+  line-height: 1.02;
+  letter-spacing: -0.065em;
+  font-weight: 750;
+  max-width: 900px;
+  margin-bottom: 26px;
+}
+
+.hero .lead {
+  color: var(--muted);
+  font-size: 1.2rem;
+  line-height: 1.65;
+  max-width: 700px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.action-primary {
+  display: inline-block;
+  background: var(--orange);
+  color: white !important;
+  text-decoration: none;
+  padding: 13px 22px;
+  border-radius: 4px;
+  font-weight: 650;
+}
+
+.action-primary:hover {
+  background: #b9471d;
+}
+
+.action-secondary {
+  display: inline-block;
+  border: 1px solid #bcbab2;
+  color: var(--ink) !important;
+  text-decoration: none;
+  padding: 13px 22px;
+  border-radius: 4px;
+  font-weight: 650;
+}
+
+.action-secondary:hover {
+  background: #eeece5;
+}
+
+.section-label {
+  color: var(--orange);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.feature-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 26px;
+  height: 100%;
+}
+
+.feature-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.feature-card p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.number-label {
+  color: var(--orange);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.home-section {
+  padding: 55px 0;
+  border-top: 1px solid var(--line);
+}
+
+.home-section h2 {
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.note-panel {
+  background: #eeece5;
+  border-left: 4px solid var(--orange);
+  padding: 22px 26px;
+  margin: 25px 0;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  padding-top: 24px;
+  margin-top: 60px;
+}
+
+
+/* Explore page */
+
+.explore-header {
+  padding: 48px 0 28px;
+  max-width: 850px;
+}
+
+.explore-header h1 {
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  letter-spacing: -0.055em;
+  font-weight: 750;
+  margin-bottom: 16px;
+}
+
+.explore-header .lead {
+  color: var(--muted);
+  line-height: 1.6;
+  max-width: 760px;
+}
+
+.explorer-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 18px 22px;
+  margin: 12px 0 20px;
+  border-radius: 5px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 220px;
+}
+
+.control-group label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.control-group select {
+  padding: 10px 12px;
+  border: 1px solid #ccc9c0;
+  border-radius: 4px;
+  background: white;
+  color: var(--ink);
+  min-width: 220px;
+}
+
+.explorer-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(280px, 0.8fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+#neighborhood-map {
+  height: 650px;
+  min-height: 450px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #e9e7e0;
+  z-index: 1;
+}
+
+#neighborhood-panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 24px;
+  min-height: 400px;
+}
+
+.panel-placeholder {
+  padding-top: 12px;
+}
+
+.panel-placeholder h3 {
+  font-size: 1.35rem;
+  margin-top: 14px;
+}
+
+.panel-placeholder p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.map-caption {
+  color: var(--muted);
+  font-size: 0.78rem;
+  margin-top: 12px;
+}
+
+@media (max-width: 850px) {
+  .explorer-layout {
+    grid-template-columns: 1fr;
+  }
+
+  #neighborhood-map {
+    height: 500px;
+  }
+}
+
+
+/* Neighborhood profile */
+
+.profile-borough {
+  color: var(--muted);
+  margin-top: -8px;
+}
+
+.profile-section {
+  border-top: 1px solid var(--line);
+  margin-top: 22px;
+  padding-top: 16px;
+}
+
+.profile-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid #efeee9;
+  font-size: 0.88rem;
+}
+
+.profile-stat span {
+  color: var(--muted);
+}
+
+.profile-stat strong {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.profile-footnote {
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  margin-top: 20px;
+}
+
+.map-legend {
+  background: white;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 0.78rem;
+  min-width: 170px;
+}
+
+.legend-gradient {
+  height: 12px;
+  margin: 9px 0 5px;
+  background: linear-gradient(
+    to right,
+    #f8d9c9,
+    #f2b99c,
+    #e9956d,
+    #df7044,
+    #bd461e
+  );
+}
+
+.legend-values {
+  display: flex;
+  justify-content: space-between;
+}
+
+.legend-missing {
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+
+/* ========================================
+   NEIGHBORHOOD COMPARISON PAGE
+======================================== */
+
+.comparison-controls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.comparison-select {
+    background: #ffffff;
+    border: 1px solid #dedbd5;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+
+.comparison-select label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+    color: #242424;
+}
+
+.comparison-select select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #c9c5bd;
+    border-radius: 5px;
+    background: #fff;
+    color: #242424;
+    font-size: 0.95rem;
+}
+
+.comparison-placeholder {
+    background: #f1efe9;
+    border-left: 4px solid #d95d2a;
+    padding: 1.25rem;
+    color: #555;
+    margin: 2rem 0;
+}
+
+.comparison-heading {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0 1rem;
+}
+
+.comparison-heading > div {
+    border-bottom: 3px solid #d95d2a;
+    padding: 0.75rem 0;
+}
+
+.comparison-heading h3 {
+    font-size: 1.35rem;
+    font-weight: 650;
+    margin-bottom: 0.25rem;
+    color: #242424;
+}
+
+.comparison-heading p {
+    color: #777;
+    margin: 0;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    margin: 1rem 0;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 0.9rem 1rem;
+    border-bottom: 1px solid #e7e4de;
+    text-align: left;
+}
+
+.comparison-table thead th {
+    background: #242424;
+    color: #fff;
+    font-weight: 600;
+}
+
+.comparison-table tbody td:first-child {
+    font-weight: 500;
+    color: #454545;
+    width: 40%;
+}
+
+.comparison-table .comparison-category th {
+    background: #eeeae2;
+    color: #242424;
+    font-size: 0.95rem;
+    padding: 0.75rem 1rem;
+    text-align: left;
+}
+
+.comparison-note {
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+    background: #f1efe9;
+    border-radius: 5px;
+    color: #666;
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .comparison-controls,
+    .comparison-heading {
+        grid-template-columns: 1fr;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+        padding: 0.65rem 0.5rem;
+        font-size: 0.82rem;
+    }
+}
+
+
+/* ========================================
+   COMPARISON CHARTS
+======================================== */
+
+.comparison-chart-heading {
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+    font-weight: 650;
+    color: #242424;
+}
+
+.comparison-chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin: 1rem 0 2rem;
+}
+
+.comparison-chart {
+    min-width: 0;
+    min-height: 320px;
+    background: #ffffff;
+    border: 1px solid #e2ded7;
+    border-radius: 8px;
+    padding: 0.5rem;
+}
+
+@media (max-width: 800px) {
+    .comparison-chart-grid {
+        grid-template-columns: 1fr;
+    }
+}

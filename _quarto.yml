@@ -1,0 +1,37 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - explore.qmd
+    - compare.qmd
+    - methodology.qmd
+  resources:
+    - data/geojson/nyc_neighborhoods_master.geojson
+    - assets/js/explore.js
+    - assets/js/compare.js
+
+website:
+  title: "NYC Restaurant Site Selection"
+  description: "An interactive neighborhood analysis tool for restaurant site selection in New York City."
+  navbar:
+    background: "#242424"
+    foreground: "#FFFFFF"
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Explore"
+        href: explore.qmd
+      - text: "Compare"
+        href: compare.qmd
+      - text: "Methodology"
+        href: methodology.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - assets/css/styles.scss
+    toc: false
+    smooth-scroll: true
+    page-layout: full

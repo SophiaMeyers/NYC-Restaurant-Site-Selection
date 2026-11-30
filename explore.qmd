@@ -1,0 +1,68 @@
+---
+title: "Explore Neighborhoods"
+---
+
+<div class="explore-header">
+<div class="eyebrow">01 / Neighborhood Explorer</div>
+<h1>Explore New York City</h1>
+<p class="lead">
+Examine neighborhood characteristics, explore geographic patterns,
+and identify locations worth investigating for different restaurant concepts.
+</p>
+</div>
+
+<div class="explorer-controls">
+<div class="control-group">
+<label for="borough-filter">Borough</label>
+<select id="borough-filter">
+<option value="All">All boroughs</option>
+<option value="Bronx">Bronx</option>
+<option value="Brooklyn">Brooklyn</option>
+<option value="Manhattan">Manhattan</option>
+<option value="Queens">Queens</option>
+<option value="Staten Island">Staten Island</option>
+</select>
+</div>
+
+<div class="control-group">
+<label for="indicator-select">Map indicator</label>
+<select id="indicator-select">
+<option value="restaurant_count">Restaurant count</option>
+<option value="restaurants_per_sq_km">Restaurant density</option>
+<option value="total_population">Population</option>
+<option value="population_density_sq_km">Population density</option>
+<option value="median_household_income_approx">Median household income (approx.)</option>
+<option value="outdoor_business_count">Outdoor dining businesses</option>
+<option value="bid_count">Business improvement districts</option>
+<option value="commercial_share_nta_pct">Commercial zoning share</option>
+<option value="manufacturing_share_nta_pct">Manufacturing zoning share</option>
+</select>
+</div>
+</div>
+
+<div class="explorer-layout">
+<div id="neighborhood-map" aria-label="Interactive map of New York City neighborhoods"></div>
+
+<aside id="neighborhood-panel">
+<div class="panel-placeholder">
+<div class="section-label">Neighborhood profile</div>
+<h3>Select a neighborhood</h3>
+<p>
+Click a neighborhood on the map to view its demographic,
+restaurant, and commercial characteristics.
+</p>
+</div>
+</aside>
+</div>
+
+<div class="map-caption">
+
+</div>
+
+<link
+rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/js/explore.js"></script>

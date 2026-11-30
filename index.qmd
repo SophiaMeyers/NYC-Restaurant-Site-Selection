@@ -1,0 +1,98 @@
+---
+title: "Home"
+---
+
+<div class="hero">
+
+<div class="eyebrow">Urban Analytics · New York City</div>
+
+# Where should your restaurant be?
+
+<p class="lead">
+Explore New York City's neighborhoods through demographic, commercial,
+restaurant, and land-use data. Compare neighborhood characteristics to
+identify locations that align with your restaurant concept.
+</p>
+
+<div class="hero-actions">
+<a class="action-primary" href="explore.html">Explore Neighborhoods →</a>
+<a class="action-secondary" href="methodology.html">How It Works</a>
+</div>
+
+</div>
+
+<div class="home-section">
+
+<div class="section-label">The project</div>
+
+## A neighborhood-level approach to site selection
+
+Choosing where to open a restaurant involves more than finding an available
+storefront. Neighborhood population, household characteristics, existing
+restaurants, commercial activity, outdoor dining, and land-use patterns
+all contribute to the context in which a business would operate.
+
+This tool brings these datasets together to help prospective restaurant
+owners explore and compare neighborhoods across New York City.
+
+</div>
+
+<div class="home-section">
+
+<div class="section-label">Explore the tool</div>
+
+## From citywide patterns to neighborhood comparisons
+
+::: {.grid .gap-4}
+
+::: {.g-col-12 .g-col-md-4}
+<div class="feature-card">
+<div class="number-label">01 / EXPLORE</div>
+### Map the city
+
+Explore an interactive map of NYC neighborhoods and inspect the indicators
+that describe each area's demographic, restaurant, and commercial landscape.
+</div>
+:::
+
+::: {.g-col-12 .g-col-md-4}
+<div class="feature-card">
+<div class="number-label">02 / COMPARE</div>
+### Compare locations
+
+Evaluate multiple neighborhoods side by side to understand how their
+characteristics differ and where potential trade-offs emerge.
+</div>
+:::
+
+::: {.g-col-12 .g-col-md-4}
+<div class="feature-card">
+<div class="number-label">03 / UNDERSTAND</div>
+### Explore the evidence
+
+Review the underlying datasets, indicator definitions, and methodological
+limitations behind the analysis.
+</div>
+:::
+
+:::
+
+</div>
+
+<div class="home-section">
+
+<div class="section-label">Designed for different concepts</div>
+
+## Different restaurants, different considerations
+
+A neighborhood that may suit a café could have very different characteristics
+from one that may suit a family restaurant or fine-dining establishment.
+
+The tool will let users explore relevant indicators for different restaurant
+concepts without reducing neighborhood suitability to a single score.
+
+<div class="note-panel">
+
+</div>
+
+</div>

@@ -1,0 +1,33 @@
+---
+title: "Compare Neighborhoods"
+---
+
+# Compare NYC Neighborhoods
+
+Explore how different neighborhoods compare across demographics, restaurant activity, outdoor dining, and commercial context.
+
+Select neighborhoods to see how their characteristics differ.
+
+<div class="comparison-controls">
+<div class="comparison-select">
+<label for="neighborhood-a">Neighborhood 1</label>
+<select id="neighborhood-a">
+<option value="">Select a neighborhood</option>
+</select>
+</div>
+<div class="comparison-select">
+<label for="neighborhood-b">Neighborhood 2</label>
+<select id="neighborhood-b">
+<option value="">Select a neighborhood</option>
+</select>
+</div>
+</div>
+
+<div id="comparison-results">
+<p class="comparison-placeholder">
+Select two neighborhoods to begin comparing them.
+</p>
+</div>
+
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<script src="assets/js/compare.js"></script>
