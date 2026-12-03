@@ -2,23 +2,20 @@
 title: "Methodology"
 ---
 
-# Methodology
 
 ## Project Overview
 
-The NYC Restaurant Site Selection Tool is an interactive neighborhood analysis platform designed to help prospective restaurant owners explore and compare locations across New York City.
+The tool brings together data to describe neighborhood characteristics that may be relevant to restaurant site selection and what will make specific busineses succeed.
 
-The tool brings together demographic, restaurant, outdoor dining, business district, and zoning data to describe neighborhood characteristics that may be relevant to restaurant site selection.
-
-The platform is intended as a decision-support resource. It does not predict restaurant success, recommend guaranteed investment opportunities, or replace property-level research.
+The platform is intended as a decision-support resource. It does not predict restaurant successand does not replace property-level research.
 
 ## Geographic Unit of Analysis
 
 The analysis uses New York City Neighborhood Tabulation Areas (NTAs) as its primary geographic unit.
 
-Neighborhood boundaries provide a consistent framework for joining demographic, restaurant, outdoor dining, BID, and zoning information.
+Neighborhood boundaries provide a consistent framework for joining different data.
 
-All 262 neighborhood areas are included in the analysis.
+All 262 neighborhood areas are included in the analysis but not all of them have full data.
 
 ## Data Sources and Indicators
 
@@ -27,12 +24,12 @@ All 262 neighborhood areas are included in the analysis.
 **Source:** American Community Survey (ACS) 2024 five-year estimates.
 
 Demographic indicators include:
-- Total population
-- Total households
-- Approximate median household income
-- Approximate median gross rent
-- Approximate median age
-- Population density
+- **Total population**
+- **Total households**
+- **Approximate median household income**
+- **Approximate median gross rent**
+- **Approximate median age**
+- **Population density**
 
 ACS census tract information was spatially aggregated to neighborhood areas using tract centroids. Median estimates are approximate neighborhood-level measures rather than official NTA estimates.
 
@@ -40,17 +37,17 @@ ACS census tract information was spatially aggregated to neighborhood areas usin
 
 **Source:** NYC restaurant inspection records.
 
-Restaurant records were cleaned and consolidated using restaurant identifiers (CAMIS), retaining the latest available record for each restaurant.
+Restaurant records were cleaned and consolidated using restaurant identifiers.
 
 Indicators include:
-- Restaurant count
-- Restaurant density per square kilometer
-- Average and median inspection scores
-- Number of restaurants with available inspection scores
-- Cuisine diversity
-- Health inspection grade distributions
+- **Restaurant count**
+- **Restaurant density per square kilometer**
+- **Average and median inspection scores**
+- **Number of restaurants with available inspection scores**
+- **Cuisine diversity**
+- **Health inspection grade distributions**
 
-Inspection scores represent health code violations and are not customer satisfaction ratings. Lower scores generally indicate fewer violations. Neighborhood averages should be interpreted alongside the number of restaurants with available inspection records.
+Inspection scores represent health code violations and lower scores indicate fewer violations. Neighborhood averages need to be interpreted with the number of restaurants with available inspection records since some neighborhood are lacking data.
 
 ### Outdoor Dining
 
@@ -59,13 +56,11 @@ Inspection scores represent health code violations and are not customer satisfac
 Outdoor dining records were spatially assigned to neighborhood areas.
 
 Indicators include:
-- Number of distinct businesses with outdoor dining licenses
-- Number of outdoor dining licenses
-- Sidewalk and roadway license counts
+- **Number of distinct businesses with outdoor dining licenses**
+- **Number of outdoor dining licenses**
+- **Sidewalk and roadway license counts**
 
-A business may hold both sidewalk and roadway licenses. Therefore, license counts and distinct business counts are not interchangeable.
-
-The records represent issued licenses and should not be interpreted as a verified count of currently operating outdoor dining spaces.
+The records represent issued licenses and are not necessaily a count of currently operating outdoor dining spaces.
 
 ### Business Improvement Districts
 
@@ -74,26 +69,24 @@ The records represent issued licenses and should not be interpreted as a verifie
 BID polygons were spatially intersected with neighborhood boundaries.
 
 Indicators include:
-- Number of BIDs intersecting each neighborhood
-- Percentage of neighborhood area covered by BIDs
+- **Number of BIDs intersecting each neighborhood**
+- **Percentage of neighborhood area covered by BIDs**
 
-BID presence provides context about organized commercial district management. It does not directly measure commercial performance or business demand.
+BID presence gives context to organized commercial district management.
 
 ### Zoning and Land Use Context
 
 **Source:** NYC Department of City Planning zoning GIS data.
 
 Zoning polygons were grouped into broad categories:
-- Residential
-- Commercial
-- Manufacturing
-- Mixed-use
-- Park
-- Other or special districts
+- **Residential**
+- **Commercial**
+- **Manufacturing**
+- **Mixed-use**
+- **Park**
+- **Other or special districts**
 
-The analysis calculates the area and percentage of each neighborhood associated with these categories.
-
-Zoning indicators provide general land-use context. They do not establish whether a specific property is legally permitted to operate as a restaurant. Property-level zoning, overlays, special districts, and other regulations must be reviewed separately.
+Zoning indicators are general land-use context, not whether a specific property is legally permitted to operate as a restaurant.
 
 ## Spatial Processing
 
@@ -103,15 +96,7 @@ Spatial intersections were used to associate restaurants, outdoor dining busines
 
 Area-based calculations were conducted using an appropriate projected coordinate reference system for New York City. The final neighborhood GeoJSON was exported in geographic coordinates for interactive web mapping.
 
-Restaurant density and population density are calculated as:
-
-**Restaurant density**
-
-Restaurant count divided by neighborhood area in square kilometers.
-
-**Population density**
-
-Total population divided by neighborhood area in square kilometers.
+Restaurant density and population density are calculated as restaurant count divided by neighborhood area in square kilometers and total population divided by neighborhood area in square kilometers.
 
 ## Data Limitations
 
@@ -119,11 +104,11 @@ Several limitations should be considered when interpreting the results:
 
 - **Demographic estimates:** ACS tract-level information was aggregated using tract centroids. Neighborhood median values are approximate and are not official NTA-level estimates.
 - **Missing demographic data:** Some neighborhoods have no assigned census tracts or unavailable estimates.
-- **Inspection coverage:** Not all restaurants have valid inspection dates or scores. Average inspection scores may be based on relatively small samples.
+- **Inspection coverage:** Not all restaurants have valid inspection dates or scores and average inspection scores may be based on relatively small samples.
 - **Outdoor dining:** Issued licenses do not guarantee that an outdoor dining space is currently operating.
-- **BID coverage:** A neighborhood may intersect multiple BID boundaries, and BID presence does not necessarily indicate commercial demand.
-- **Zoning:** Broad zoning categories simplify a more complex regulatory system. Neighborhood-level percentages cannot determine property-level development permissions.
-- **Neighborhood scale:** Conditions can vary considerably within an NTA. Neighborhood averages may obscure block-level differences.
+- **BID coverage:** A neighborhood may intersect multiple BID boundaries.
+- **Zoning:** Broad zoning categories simplify a more complex regulatory system.
+- **Neighborhood scale:** Neighborhood averages may obscure block-level differences.
 
 Missing values are retained as unavailable rather than automatically interpreted as zero.
 
@@ -131,14 +116,12 @@ Missing values are retained as unavailable rather than automatically interpreted
 
 The indicators are intended to be considered together.
 
-For example, a neighborhood with high restaurant density may have an established dining market but also substantial competition. A neighborhood with fewer restaurants may have less competition, but this alone does not establish unmet demand.
-
-Demographics, commercial context, outdoor dining infrastructure, and the existing restaurant landscape should all be considered when evaluating a potential location.
+A neighborhood with high restaurant density may have an established dining market but also competition. A neighborhood with fewer restaurants may have less competition, but this does not neccesarily signal an unmet demand.
 
 The tool supports exploratory comparison rather than producing a single ranking or restaurant-success score.
 
 ## Intended Use
 
-This platform is an educational and exploratory planning tool. It provides a neighborhood-scale overview to support further research.
+This platform is an exploratory planning tool. It provides a neighborhood-scale overview and context to support business owners in making decisions.
 
 Before selecting a location, prospective restaurant owners should also investigate specific properties, pedestrian activity, transportation access, rents, commercial leases, applicable zoning regulations, and local market conditions.
