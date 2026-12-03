@@ -9,7 +9,7 @@ title: "Home"
 # Where should your restaurant be?
 
 <p class="lead">
-Explore New York City's neighborhoods through demographic, commercial,
+Explore New York City's neighborhoods through demographic, commercial/
 restaurant, and land-use data. Compare neighborhood characteristics to
 identify locations that align with your restaurant concept.
 </p>
@@ -30,10 +30,8 @@ identify locations that align with your restaurant concept.
 Choosing where to open a restaurant involves more than finding an available
 storefront. Neighborhood population, household characteristics, existing
 restaurants, commercial activity, outdoor dining, and land-use patterns
-all contribute to the context in which a business would operate.
+all contribute to the context in which a business would succeed.
 
-This tool brings these datasets together to help prospective restaurant
-owners explore and compare neighborhoods across New York City.
 
 </div>
 
@@ -50,8 +48,7 @@ owners explore and compare neighborhoods across New York City.
 <div class="number-label">01 / EXPLORE</div>
 ### Map the city
 
-Explore an interactive map of NYC neighborhoods and inspect the indicators
-that describe each area's demographic, restaurant, and commercial landscape.
+
 </div>
 :::
 
@@ -60,8 +57,7 @@ that describe each area's demographic, restaurant, and commercial landscape.
 <div class="number-label">02 / COMPARE</div>
 ### Compare locations
 
-Evaluate multiple neighborhoods side by side to understand how their
-characteristics differ and where potential trade-offs emerge.
+
 </div>
 :::
 
@@ -70,8 +66,7 @@ characteristics differ and where potential trade-offs emerge.
 <div class="number-label">03 / UNDERSTAND</div>
 ### Explore the evidence
 
-Review the underlying datasets, indicator definitions, and methodological
-limitations behind the analysis.
+
 </div>
 :::
 
@@ -85,11 +80,9 @@ limitations behind the analysis.
 
 ## Different restaurants, different considerations
 
-A neighborhood that may suit a café could have very different characteristics
+A neighborhood that may suit a cafe could have very different characteristics
 from one that may suit a family restaurant or fine-dining establishment.
 
-The tool will let users explore relevant indicators for different restaurant
-concepts without reducing neighborhood suitability to a single score.
 
 <div class="note-panel">
 
