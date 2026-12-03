@@ -145,56 +145,51 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="methodology" class="level1">
-<h1>Methodology</h1>
 <section id="project-overview" class="level2">
 <h2 class="anchored" data-anchor-id="project-overview">Project Overview</h2>
-<p>The NYC Restaurant Site Selection Tool is an interactive neighborhood analysis platform designed to help prospective restaurant owners explore and compare locations across New York City.</p>
-<p>The tool brings together demographic, restaurant, outdoor dining, business district, and zoning data to describe neighborhood characteristics that may be relevant to restaurant site selection.</p>
-<p>The platform is intended as a decision-support resource. It does not predict restaurant success, recommend guaranteed investment opportunities, or replace property-level research.</p>
+<p>The tool brings together data to describe neighborhood characteristics that may be relevant to restaurant site selection and what will make specific busineses succeed.</p>
+<p>The platform is intended as a decision-support resource. It does not predict restaurant successand does not replace property-level research.</p>
 </section>
 <section id="geographic-unit-of-analysis" class="level2">
 <h2 class="anchored" data-anchor-id="geographic-unit-of-analysis">Geographic Unit of Analysis</h2>
 <p>The analysis uses New York City Neighborhood Tabulation Areas (NTAs) as its primary geographic unit.</p>
-<p>Neighborhood boundaries provide a consistent framework for joining demographic, restaurant, outdoor dining, BID, and zoning information.</p>
-<p>All 262 neighborhood areas are included in the analysis.</p>
+<p>Neighborhood boundaries provide a consistent framework for joining different data.</p>
+<p>All 262 neighborhood areas are included in the analysis but not all of them have full data.</p>
 </section>
 <section id="data-sources-and-indicators" class="level2">
 <h2 class="anchored" data-anchor-id="data-sources-and-indicators">Data Sources and Indicators</h2>
 <section id="demographics" class="level3">
 <h3 class="anchored" data-anchor-id="demographics">Demographics</h3>
 <p><strong>Source:</strong> American Community Survey (ACS) 2024 five-year estimates.</p>
-<p>Demographic indicators include: - Total population - Total households - Approximate median household income - Approximate median gross rent - Approximate median age - Population density</p>
+<p>Demographic indicators include: - <strong>Total population</strong> - <strong>Total households</strong> - <strong>Approximate median household income</strong> - <strong>Approximate median gross rent</strong> - <strong>Approximate median age</strong> - <strong>Population density</strong></p>
 <p>ACS census tract information was spatially aggregated to neighborhood areas using tract centroids. Median estimates are approximate neighborhood-level measures rather than official NTA estimates.</p>
 </section>
 <section id="restaurant-landscape" class="level3">
 <h3 class="anchored" data-anchor-id="restaurant-landscape">Restaurant Landscape</h3>
 <p><strong>Source:</strong> NYC restaurant inspection records.</p>
-<p>Restaurant records were cleaned and consolidated using restaurant identifiers (CAMIS), retaining the latest available record for each restaurant.</p>
-<p>Indicators include: - Restaurant count - Restaurant density per square kilometer - Average and median inspection scores - Number of restaurants with available inspection scores - Cuisine diversity - Health inspection grade distributions</p>
-<p>Inspection scores represent health code violations and are not customer satisfaction ratings. Lower scores generally indicate fewer violations. Neighborhood averages should be interpreted alongside the number of restaurants with available inspection records.</p>
+<p>Restaurant records were cleaned and consolidated using restaurant identifiers.</p>
+<p>Indicators include: - <strong>Restaurant count</strong> - <strong>Restaurant density per square kilometer</strong> - <strong>Average and median inspection scores</strong> - <strong>Number of restaurants with available inspection scores</strong> - <strong>Cuisine diversity</strong> - <strong>Health inspection grade distributions</strong></p>
+<p>Inspection scores represent health code violations and lower scores indicate fewer violations. Neighborhood averages need to be interpreted with the number of restaurants with available inspection records since some neighborhood are lacking data.</p>
 </section>
 <section id="outdoor-dining" class="level3">
 <h3 class="anchored" data-anchor-id="outdoor-dining">Outdoor Dining</h3>
 <p><strong>Source:</strong> NYC outdoor dining licensing records.</p>
 <p>Outdoor dining records were spatially assigned to neighborhood areas.</p>
-<p>Indicators include: - Number of distinct businesses with outdoor dining licenses - Number of outdoor dining licenses - Sidewalk and roadway license counts</p>
-<p>A business may hold both sidewalk and roadway licenses. Therefore, license counts and distinct business counts are not interchangeable.</p>
-<p>The records represent issued licenses and should not be interpreted as a verified count of currently operating outdoor dining spaces.</p>
+<p>Indicators include: - <strong>Number of distinct businesses with outdoor dining licenses</strong> - <strong>Number of outdoor dining licenses</strong> - <strong>Sidewalk and roadway license counts</strong></p>
+<p>The records represent issued licenses and are not necessaily a count of currently operating outdoor dining spaces.</p>
 </section>
 <section id="business-improvement-districts" class="level3">
 <h3 class="anchored" data-anchor-id="business-improvement-districts">Business Improvement Districts</h3>
 <p><strong>Source:</strong> NYC Business Improvement District boundary data.</p>
 <p>BID polygons were spatially intersected with neighborhood boundaries.</p>
-<p>Indicators include: - Number of BIDs intersecting each neighborhood - Percentage of neighborhood area covered by BIDs</p>
-<p>BID presence provides context about organized commercial district management. It does not directly measure commercial performance or business demand.</p>
+<p>Indicators include: - <strong>Number of BIDs intersecting each neighborhood</strong> - <strong>Percentage of neighborhood area covered by BIDs</strong></p>
+<p>BID presence gives context to organized commercial district management.</p>
 </section>
 <section id="zoning-and-land-use-context" class="level3">
 <h3 class="anchored" data-anchor-id="zoning-and-land-use-context">Zoning and Land Use Context</h3>
 <p><strong>Source:</strong> NYC Department of City Planning zoning GIS data.</p>
-<p>Zoning polygons were grouped into broad categories: - Residential - Commercial - Manufacturing - Mixed-use - Park - Other or special districts</p>
-<p>The analysis calculates the area and percentage of each neighborhood associated with these categories.</p>
-<p>Zoning indicators provide general land-use context. They do not establish whether a specific property is legally permitted to operate as a restaurant. Property-level zoning, overlays, special districts, and other regulations must be reviewed separately.</p>
+<p>Zoning polygons were grouped into broad categories: - <strong>Residential</strong> - <strong>Commercial</strong> - <strong>Manufacturing</strong> - <strong>Mixed-use</strong> - <strong>Park</strong> - <strong>Other or special districts</strong></p>
+<p>Zoning indicators are general land-use context, not whether a specific property is legally permitted to operate as a restaurant.</p>
 </section>
 </section>
 <section id="spatial-processing" class="level2">
@@ -202,11 +197,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Geographic datasets were standardized and processed using Python and GeoPandas.</p>
 <p>Spatial intersections were used to associate restaurants, outdoor dining businesses, BIDs, and zoning polygons with neighborhood boundaries.</p>
 <p>Area-based calculations were conducted using an appropriate projected coordinate reference system for New York City. The final neighborhood GeoJSON was exported in geographic coordinates for interactive web mapping.</p>
-<p>Restaurant density and population density are calculated as:</p>
-<p><strong>Restaurant density</strong></p>
-<p>Restaurant count divided by neighborhood area in square kilometers.</p>
-<p><strong>Population density</strong></p>
-<p>Total population divided by neighborhood area in square kilometers.</p>
+<p>Restaurant density and population density are calculated as restaurant count divided by neighborhood area in square kilometers and total population divided by neighborhood area in square kilometers.</p>
 </section>
 <section id="data-limitations" class="level2">
 <h2 class="anchored" data-anchor-id="data-limitations">Data Limitations</h2>
@@ -214,28 +205,26 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><strong>Demographic estimates:</strong> ACS tract-level information was aggregated using tract centroids. Neighborhood median values are approximate and are not official NTA-level estimates.</li>
 <li><strong>Missing demographic data:</strong> Some neighborhoods have no assigned census tracts or unavailable estimates.</li>
-<li><strong>Inspection coverage:</strong> Not all restaurants have valid inspection dates or scores. Average inspection scores may be based on relatively small samples.</li>
+<li><strong>Inspection coverage:</strong> Not all restaurants have valid inspection dates or scores and average inspection scores may be based on relatively small samples.</li>
 <li><strong>Outdoor dining:</strong> Issued licenses do not guarantee that an outdoor dining space is currently operating.</li>
-<li><strong>BID coverage:</strong> A neighborhood may intersect multiple BID boundaries, and BID presence does not necessarily indicate commercial demand.</li>
-<li><strong>Zoning:</strong> Broad zoning categories simplify a more complex regulatory system. Neighborhood-level percentages cannot determine property-level development permissions.</li>
-<li><strong>Neighborhood scale:</strong> Conditions can vary considerably within an NTA. Neighborhood averages may obscure block-level differences.</li>
+<li><strong>BID coverage:</strong> A neighborhood may intersect multiple BID boundaries.</li>
+<li><strong>Zoning:</strong> Broad zoning categories simplify a more complex regulatory system.</li>
+<li><strong>Neighborhood scale:</strong> Neighborhood averages may obscure block-level differences.</li>
 </ul>
 <p>Missing values are retained as unavailable rather than automatically interpreted as zero.</p>
 </section>
 <section id="interpreting-the-tool" class="level2">
 <h2 class="anchored" data-anchor-id="interpreting-the-tool">Interpreting the Tool</h2>
 <p>The indicators are intended to be considered together.</p>
-<p>For example, a neighborhood with high restaurant density may have an established dining market but also substantial competition. A neighborhood with fewer restaurants may have less competition, but this alone does not establish unmet demand.</p>
-<p>Demographics, commercial context, outdoor dining infrastructure, and the existing restaurant landscape should all be considered when evaluating a potential location.</p>
+<p>A neighborhood with high restaurant density may have an established dining market but also competition. A neighborhood with fewer restaurants may have less competition, but this does not neccesarily signal an unmet demand.</p>
 <p>The tool supports exploratory comparison rather than producing a single ranking or restaurant-success score.</p>
 </section>
 <section id="intended-use" class="level2">
 <h2 class="anchored" data-anchor-id="intended-use">Intended Use</h2>
-<p>This platform is an educational and exploratory planning tool. It provides a neighborhood-scale overview to support further research.</p>
+<p>This platform is an exploratory planning tool. It provides a neighborhood-scale overview and context to support business owners in making decisions.</p>
 <p>Before selecting a location, prospective restaurant owners should also investigate specific properties, pedestrian activity, transportation access, rents, commercial leases, applicable zoning regulations, and local market conditions.</p>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->
